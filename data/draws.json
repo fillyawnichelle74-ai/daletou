@@ -5489,6 +5489,22 @@
         4
       ],
       "sourceUrl": "https://www.9011.com.cn/lottery/dlt"
+    },
+    {
+      "issue": "26136",
+      "date": "2026-11-28",
+      "front": [
+        1,
+        12,
+        24,
+        28,
+        32
+      ],
+      "back": [
+        1,
+        8
+      ],
+      "sourceUrl": "https://www.9011.com.cn/lottery/dlt"
     }
   ]
 }
