@@ -7760,8 +7760,9 @@
     }
   },
   "sourceStatus": {
-    "state": "fresh",
-    "checkedAt": "2026-12-19T04:48:11.442Z",
-    "cutoffIssue": "26144"
+    "state": "stale",
+    "checkedAt": "2026-12-19T13:58:57.002Z",
+    "cutoffIssue": "26144",
+    "message": "Official latest mismatch"
   }
 }
