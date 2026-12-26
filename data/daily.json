@@ -8824,8 +8824,9 @@
     }
   },
   "sourceStatus": {
-    "state": "fresh",
-    "checkedAt": "2026-12-25T23:50:07.876Z",
-    "cutoffIssue": "26147"
+    "state": "stale",
+    "checkedAt": "2026-12-26T05:30:03.941Z",
+    "cutoffIssue": "26147",
+    "message": "Source timeout"
   }
 }
