@@ -8976,8 +8976,9 @@
     }
   },
   "sourceStatus": {
-    "state": "fresh",
-    "checkedAt": "2026-12-26T23:35:51.910Z",
-    "cutoffIssue": "26148"
+    "state": "stale",
+    "checkedAt": "2026-12-27T05:19:28.273Z",
+    "cutoffIssue": "26148",
+    "message": "Source HTTP 500: https://www.9011.com.cn/lottery/dlt?page=1"
   }
 }
