@@ -9130,7 +9130,7 @@
   },
   "sourceStatus": {
     "state": "stale",
-    "checkedAt": "2026-12-27T20:30:14.064Z",
+    "checkedAt": "2026-12-28T05:49:50.360Z",
     "cutoffIssue": "26148",
     "message": "Source HTTP 500: https://www.9011.com.cn/lottery/dlt?page=1"
   }
