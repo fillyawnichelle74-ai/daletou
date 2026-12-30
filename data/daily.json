@@ -1,5 +1,5 @@
 {
-  "lastSuccessfulSync": "2026-12-30T16:20:17.011Z",
+  "lastSuccessfulSync": "2026-12-30T21:57:57.281Z",
   "records": {
     "2026-10-29": {
       "date": "2026-10-29",
@@ -9588,7 +9588,7 @@
   },
   "sourceStatus": {
     "state": "fresh",
-    "checkedAt": "2026-12-30T16:20:17.011Z",
+    "checkedAt": "2026-12-30T21:57:57.281Z",
     "cutoffIssue": "26150"
   }
 }
