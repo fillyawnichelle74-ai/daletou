@@ -5729,6 +5729,22 @@
         9
       ],
       "sourceUrl": "https://www.9011.com.cn/lottery/dlt"
+    },
+    {
+      "issue": "27001",
+      "date": "2027-01-02",
+      "front": [
+        5,
+        15,
+        16,
+        33,
+        34
+      ],
+      "back": [
+        8,
+        10
+      ],
+      "sourceUrl": "https://www.9011.com.cn/lottery/dlt"
     }
   ]
 }
